@@ -19,7 +19,7 @@ django-tables2==2.4.0
 django-unused-media==0.2.2
 djangorestframework==3.12.4
 docopt==0.6.2
-docxtpl==0.11.5
+docform>=1.1.0
 elasticsearch==7.6.0
 git+https://github.com/cedadev/fwtheme-django.git
 git+https://github.com/cedadev/fwtheme-django-ceda-serv.git
